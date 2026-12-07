@@ -68,6 +68,7 @@ DDK consumes platform capabilities; it does not replace policy enforcement or sh
 |------|------------|
 | [**donkey-development-kit**](https://github.com/Donkey-Development-Kit/donkey-development-kit) | The Python SDK and CLI: governed model and MCP tool access, Exchange publication, user identity, approvals, A2A serving, typed refusals, budget pacing, telemetry, and local testing. |
 | [**donkey-development-kit-demos**](https://github.com/Donkey-Development-Kit/donkey-development-kit-demos) | Runnable scenario and presentation demos, companion to the SDK. |
+| [**donkey-development-kit-videos**](https://github.com/Donkey-Development-Kit/donkey-development-kit-videos) | The video gallery for the docs site: web-encoded feature and tutorial videos. Watch them in the [video gallery](https://docs.donkey-kit.dev/video-gallery). |
 
 ## Get started
 
